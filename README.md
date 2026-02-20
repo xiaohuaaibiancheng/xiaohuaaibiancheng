@@ -22,9 +22,10 @@
 <h2>✒️ Recent Posts</h2>
 <details>
     <summary>Explore</summary>
-    <li>暂无近期文章，敬请期待！</li>
+    <li>[Learning to Rebalance Multi-Modal Optimization by Adaptively Masking Subnetworks 解读与个人思考](https://blog.csdn.net/hollow__world/article/details/154352288?spm=1001.2014.3001.5502)</li>
+  <li>[大模型学习笔记之Dense模型与MOE模型比较] (https://blog.csdn.net/hollow__world/article/details/146908095?spm=1001.2014.3001.5502)</li>
 </details>
-<p><a target="_blank" href="https://github.com/xiaohuaaibiancheng">Read More</a></p>
+<p><a target="_blank" href="https://blog.csdn.net/hollow__world?type=blog">Read More</a></p>
 
 <h2>🚀 Some Tools I Use</h2>
 <p align="left">
