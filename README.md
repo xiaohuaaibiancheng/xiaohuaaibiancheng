@@ -1,47 +1,57 @@
-<h2>Hey 👋, I'm <a href="https://github.com/xiaohuaaibiancheng">ML Student</a></h2>
-<p>I'm passionate about <strong>Python</strong>, <strong>Machine Learning</strong>, and building technological convenience for everyone. I'm ready to create new projects—maybe the next big thing!</p>
-<p>
-  <a href="https://github.com/xiaohuaaibiancheng">
-    <img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&labelColor=181717&logo=Github&link=https://github.com/xiaohuaaibiancheng" alt="GitHub Badge">
-  </a>
-  <a href="mailto:your-email@example.com">
-    <img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&labelColor=D14836&logo=Gmail&link=mailto:your-email@example.com" alt="Email Badge">
-  </a>
-</p>
-<p>🍌 Keep learning, stay curious, and shoot some hoops! 🏀</p>
-<img align="right" src="https://media1.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" />
+### Hi, I'm Junhua Xiao 👋
 
-<h2>⚡️ A Few Quick Facts</h2>
-<ul>
-<li>🔭 Currently learning and developing with <strong>Python</strong> and <strong>Machine Learning</strong>.</li>
-<li>🧐 Interested in creating technological convenience for everyone.</li>
-<li>👨‍💻 Personal and learning projects will be available on <a href="https://github.com/xiaohuaaibiancheng">GitHub</a>.</li>
-<li>🏀 Fond of learning and basketball.</li>
-</ul>
+**Master's Student** · School of Artificial Intelligence, Dalian University of Technology
 
-<h2>✒️ Recent Posts</h2>
-<details>
-    <summary>Explore</summary>
-    <li>[Learning to Rebalance Multi-Modal Optimization by Adaptively Masking Subnetworks 解读与个人思考](https://blog.csdn.net/hollow__world/article/details/154352288?spm=1001.2014.3001.5502)</li>
-  <li>[大模型学习笔记之Dense模型与MOE模型比较] (https://blog.csdn.net/hollow__world/article/details/146908095?spm=1001.2014.3001.5502)</li>
-</details>
-<p><a target="_blank" href="https://blog.csdn.net/hollow__world?type=blog">Read More</a></p>
-
-<h2>🚀 Some Tools I Use</h2>
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original-wordmark.svg" alt="python" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="pytorch" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="tensorflow" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="25" height="25" />
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="25" height="25" />
-</p>
-
-<img src="https://github-readme-stats.vercel.app/api?username=xiaohuaaibiancheng&show_icons=true&theme=radical" alt="xiaohuaaibiancheng" />
+I study how large language models can keep learning: adapting to new tasks and domains
+without forgetting what they already know.
 
 <p>
-  <a href="http://hits.dwyl.com/xiaohuaaibiancheng/xiaohuaaibiancheng.svg?style=flat-square">
-    <img src="https://hits.dwyl.com/xiaohuaaibiancheng/xiaohuaaibiancheng/xiaohuaaibiancheng.svg?style=flat-square" alt="HitCount">
-  </a>
+  <a href="mailto:xiaojunhua@mail.dlut.edu.cn"><img src="https://img.shields.io/badge/Email-xiaojunhua%40mail.dlut.edu.cn-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/xiaohuaaibiancheng"><img src="https://img.shields.io/badge/GitHub-xiaohuaaibiancheng-181717?style=flat-square&logo=github" alt="GitHub"></a>
+  <a href="https://xiaohuaaibiancheng.github.io"><img src="https://img.shields.io/badge/Homepage-xiaohuaaibiancheng.github.io-2ea44f?style=flat-square&logo=googlechrome&logoColor=white" alt="Homepage"></a>
+</p>
+
+---
+
+## 🔬 Research Interests
+
+- **Continual Learning for Large Language Models** — sequential adaptation, task interference, and catastrophic forgetting
+- **Parameter-Efficient Fine-Tuning (PEFT)** — LoRA, adapters, and low-rank model adaptation
+- **Model Merging & Task Arithmetic** — composing independently trained adapters
+- **Reinforcement Learning** and its use in post-training language models
+- **Machine Learning & Deep Learning** foundations
+
+My current work focuses on continual learning for LLMs, parameter-efficient adaptation,
+and methods for mitigating catastrophic forgetting under sequential task streams.
+
+## 🛠️ Technical Skills
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="28" height="28" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="28" height="28" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="28" height="28" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="28" height="28" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="28" height="28" />
+</p>
+
+- **Languages:** Python, C++, SQL, LaTeX
+- **Frameworks:** PyTorch, Hugging Face Transformers, PEFT, TRL
+- **Systems:** Linux, Docker, Git, multi-GPU training
+
+## 📌 Selected Projects
+
+- **[EACbot](https://github.com/xiaohuaaibiancheng/EACbot)** — self-hosted private AI assistant platform with per-bot cloud computers and a bot-controlled floating Live2D companion.
+- **[service](https://github.com/xiaohuaaibiancheng/service)** — CredenceAI: a multimodal fake-news detection platform combining AI-generated-content detection, credibility assessment, propagation analysis, and logical verification.
+- **[net_detect](https://github.com/xiaohuaaibiancheng/net_detect)** — network-traffic anomaly detection and traceability system based on LSTM-ResNet, with real-time packet capture and visualization.
+
+## ✍️ Recent Writing
+
+- [Learning to Rebalance Multi-Modal Optimization by Adaptively Masking Subnetworks — 解读与个人思考](https://blog.csdn.net/hollow__world/article/details/154352288)
+- [大模型学习笔记：Dense 模型与 MoE 模型比较](https://blog.csdn.net/hollow__world/article/details/146908095)
+- [More posts on CSDN →](https://blog.csdn.net/hollow__world?type=blog)
+
+---
+
+<p align="center">
+  <i>Keep learning, stay curious.</i>
 </p>
