@@ -8,7 +8,7 @@ without forgetting what they already know.
 <p>
   <a href="mailto:xiaojunhua@mail.dlut.edu.cn"><img src="https://img.shields.io/badge/Email-xiaojunhua%40mail.dlut.edu.cn-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/xiaohuaaibiancheng"><img src="https://img.shields.io/badge/GitHub-xiaohuaaibiancheng-181717?style=flat-square&logo=github" alt="GitHub"></a>
-  <a href="https://xiaohuaaibiancheng.github.io"><img src="https://img.shields.io/badge/Homepage-xiaohuaaibiancheng.github.io-2ea44f?style=flat-square&logo=googlechrome&logoColor=white" alt="Homepage"></a>
+  <a href="https://xiaohuaaibiancheng.github.io/academic/"><img src="https://img.shields.io/badge/Academic-Homepage-2ea44f?style=flat-square&logo=googlechrome&logoColor=white" alt="Homepage"></a>
 </p>
 
 ---
